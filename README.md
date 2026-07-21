@@ -1,7 +1,3 @@
-# CPL-Bench
-A Unified CARLA-Based Benchmark for Cross-Platform LiDAR Semantic Segmentation
-
-
 <h1 align="center"> <p> CPL-Bench </p></h1>
 <h3 align="center">
 <a href="xxx" target="_blank">CPL-Bench: A Unified CARLA-Based Benchmark for Cross-Platform LiDAR Semantic Segmentation</a>
