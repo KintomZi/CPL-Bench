@@ -26,7 +26,7 @@ The CPL-Bench dataset is available for download from <a href="..." target="_blan
 
 ### 2. Class
 <p align="center">
-<img src="img/town.png" alt="class distribution">
+<img src="img/class.png" alt="class distribution">
 </p>
 ###  
 
