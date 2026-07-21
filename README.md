@@ -7,5 +7,5 @@ LiDAR point cloud semantic segmentation is a fundamental task for 3D scene under
 </p>
 
 <p align="center">
-<img src="img/cross-platform.png" alt="Intro" width="800">
+<img src="img/cross-platform.png" alt="Intro" width="600">
 </p>
