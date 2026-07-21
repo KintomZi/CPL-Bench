@@ -14,21 +14,24 @@ LiDAR point cloud semantic segmentation is a fundamental task for 3D scene under
 
 ## Download
 <p align="justify">
-The CPL-Bench dataset is available for download from <a href="..." target="_blank">Baidu Netdisk</a>. It contains data collected from 8 different CARLA towns.
+The CPL-Bench dataset is available for download from <a href="..." target="_blank">Baidu Netdisk</a>. It contains data collected from eight different CARLA towns.
 </p>
 
 <p align="center">
 <img src="img/town.png" alt="CARLA Towns">
 </p>
 
-## 🔢 Dataset
+## Dataset
 ### 1. Overview
+CPL-Bench is built upon the CARLA v0.9.16 simulation engine to provide a controllable data foundation for studying platform-induced variations in LiDAR semantic segmentation. As shown in Fig.~\ref{fig:towns}, eight built-in CARLA towns, i.e., `Town01`--`Town07` and `Town10`, are selected to cover diverse urban forms and terrain conditions, including suburban residential areas, downtown business districts, mountainous towns, rural regions, and waterfront urban scenes. These towns exhibit substantial differences in building density, vegetation coverage, road topology, and terrain relief, enabling controlled cross-platform LiDAR data generation under varied geographic conditions. For each town, LiDAR data are collected from three representative platforms, namely vehicle-mounted, UAV-borne, and airborne platforms, under a unified category taxonomy and annotation protocol, so that platform-induced variations can be analyzed while keeping scene semantics consistent.
+### 2. Point cloud attributes
 
-### 2. Class
+### 3. Class
 <p align="center">
 <img src="img/class.png" alt="class distribution">
 </p>
-###  
+
+
 
 
 ## Citation
