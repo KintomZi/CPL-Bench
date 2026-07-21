@@ -29,10 +29,10 @@ CPL-Bench is built upon the CARLA v0.9.16 simulation engine to provide a control
 
 - Coordinates: `x`, `y`, `z`
 - Color: `red`, `green`, `blue`
-- Semantic label: `semantic`
+- Point-wise semantic annotation: `semantic`
 - Timestamp: `timestamp`
 - Frame index: `index_frame`
-- Semantic image ID: `semantic_image`
+- Camera semantic projection on points: `semantic_image`
 - LiDAR-surface angle: `cos_angle_lidar_surface`
 - LiDAR position: `x_lidar_position`, `y_lidar_position`, `z_lidar_position`
 
