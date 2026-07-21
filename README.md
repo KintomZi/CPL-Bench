@@ -27,7 +27,7 @@ The CPL-Bench dataset is available for download from <a href="..." target="_blan
 
 ```
 
-## 🎗️ Related Work
+## Related Work
 
 1. [CARLA Simulator](https://github.com/carla-simulator/carla)
 2. [Paris-CARLA-3D: A Real and Synthetic Outdoor Point Cloud  Dataset for Challenging Tasks in 3D Mapping](https://github.com/jedeschaud/paris_carla_simulator)
