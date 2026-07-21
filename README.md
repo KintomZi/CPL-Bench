@@ -21,7 +21,14 @@ The CPL-Bench dataset is available for download from <a href="..." target="_blan
 <img src="img/town.png" alt="CARLA Towns">
 </p>
 
+## 🔢 Dataset
+### 1. Overview
 
+### 2. Class
+<p align="center">
+<img src="img/town.png" alt="class distribution">
+</p>
+###  
 
 
 ## Citation
