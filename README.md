@@ -41,7 +41,7 @@ CPL-Bench is built upon the CARLA v0.9.16 simulation engine to provide a control
 <p align="center">
 <img src="img/class.png" alt="Class Distribution" width="800">
 <br>
-<b>Note: Class IDs range from 0 (`unclassified`) to 17 (`railtrack`).</b>
+Note: Class IDs range from 0 (`unclassified`) to 17 (`railtrack`).
 </p>
 
 ## Citation
