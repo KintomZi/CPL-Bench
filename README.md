@@ -27,21 +27,21 @@ CPL-Bench is built upon the CARLA v0.9.16 simulation engine to provide a control
 
 ### 2. Point cloud attributes (`.ply`)
 
-* x,y,z
-* red,green,blue
-* semantic
-* timestamp
-* index_frame
-* semantic_image
-* cos_angle_lidar_surface
-* x_lidar_position,y_lidar_position,y_lidar_position
+- Coordinates: `x`, `y`, `z`
+- Color: `red`, `green`, `blue`
+- Semantic label: `semantic`
+- Timestamp: `timestamp`
+- Frame index: `index_frame`
+- Semantic image ID: `semantic_image`
+- LiDAR-surface angle: `cos_angle_lidar_surface`
+- LiDAR position: `x_lidar_position`, `y_lidar_position`, `z_lidar_position`
 
 
 ### 3. Class
 <p align="center">
 <img src="img/class.png" alt="class distribution">
 </p>
-
+Note: Class IDs range from 0 (`unclassified`) to 17 (`railtrack`).
 
 
 
