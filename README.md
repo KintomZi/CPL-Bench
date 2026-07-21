@@ -12,6 +12,8 @@ LiDAR point cloud semantic segmentation is a fundamental task for 3D scene under
 ## Download
 <p align="justify">
 The CPL-Bench dataset is available for download from <a href="..." target="_blank">Baidu Netdisk</a>. It contains data from 8 different maps.
-  
+</p>
+
+<p align="center">
 <img src="img/cross-platform.png" alt="Intro" width="600">
 </p>
