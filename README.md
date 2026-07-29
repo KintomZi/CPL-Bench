@@ -69,6 +69,7 @@ To mitigate extreme class sparsity and platform-specific visibility imbalance, t
 | **Clutter(8)** | static clutter(14), dynamic clutter(15) |
 | **Water(9)** | water(16) |
 | **Railtrack(10)** | railtrack(17) |
+
 *(Note: Original 18-class labels are preserved in the `semantic` attribute for fine-grained research.)*
 
 
