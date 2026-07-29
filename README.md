@@ -35,6 +35,16 @@ The CPL-Bench dataset is available for download. It contains map-level point clo
 ### 1. Overview
 CPL-Bench is built upon the CARLA v0.9.16 simulation engine to provide a controllable data foundation for studying platform-induced variations in LiDAR semantic segmentation. Eight built-in CARLA towns, i.e., `Town01`--`Town07` and `Town10`, are selected to cover diverse urban forms and terrain conditions, including suburban residential areas, downtown business districts, mountainous towns, rural regions, and waterfront urban scenes. These towns exhibit substantial differences in building density, vegetation coverage, road topology, and terrain relief, enabling controlled cross-platform LiDAR data generation under varied geographic conditions. For each town, LiDAR data are collected from three representative platforms, namely vehicle-mounted, UAV-borne, and airborne platforms, under a unified category taxonomy and annotation protocol, so that platform-induced variations can be analyzed while keeping scene semantics consistent.
 
+### 2. Platform Configurations
+The three platforms are configured with distinct sensor heights, viewing geometries, and trajectory patterns to simulate real-world acquisition conditions:
+
+| Platform | Abbrev. | Height | Viewing Geometry | Point Density | Characteristics |
+| :--- | :---: | :---: | :--- | :--- | :--- |
+| **Mobile** | MLS | ~2.0 m | Horizontal (Street-level) | $10^3 - 10^4$ pts/m² | Dense street-level & facade details. |
+| **UAV-borne** | ULS | ~20 m | Low-altitude Oblique | $10^2 - 10^3$ pts/m² | Intermediate scale; captures ground & facades. |
+| **Airborne** | ALS | ~200 m | Near-nadir (Top-down) | $10^1 - 10^2$ pts/m² | Broad coverage; rich roof structures, sparse facades. |
+
+
 ### 3. Point Cloud Attributes (`.ply`)
 Each point in the dataset contains the following attributes:
 - **Coordinates**: `x`, `y`, `z`
