@@ -1,6 +1,5 @@
-<h1 align="center">
-  CPL-Bench: A Unified CARLA-Based Benchmark for Cross-Platform LiDAR Semantic Segmentation
-</h1>
+# CPL-Bench: A Unified CARLA-Based Benchmark for Cross-Platform LiDAR Semantic Segmentation
+
 ### 1. Overview
 CPL-Bench is a CARLA-based synthetic LiDAR benchmark that provides town-scale point clouds acquired from three representative platforms: MLS, ULS, and ALS. It is constructed upon identical virtual environments with shared scene geometry and semantic annotations, enabling direct comparison across different acquisition conditions. The dataset covers eight diverse CARLA towns and provides consistent point-level attributes, including coordinates, colors, semantic labels, and acquisition-related information. By maintaining unified scene semantics while varying platform configurations, CPL-Bench establishes a controlled environment for studying cross-platform generalization and sim-to-real transfer.
 
