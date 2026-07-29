@@ -65,8 +65,8 @@ To mitigate extreme class sparsity and platform-specific visibility imbalance, t
   <img src="img/class.png" alt="class distribution"> 
 </p> -->
 
-**Mapping Scheme (18-class $\rightarrow$ 10-class):**
-| Unified 11-Class Taxonomy | Merged Original 18 Classes (IDs 0-17) |
+**Mapping Scheme (18-class $\rightarrow$ 10-class + unclassified):**
+| Unified Taxonomy | Merged Original 18 Classes (IDs 0-17) |
 | :--- | :--- |
 | **unclassified(0)** | unclassified(0) |
 | **Ground(1)** | terrain(1), ground(2), road(3), roadline(4) |
