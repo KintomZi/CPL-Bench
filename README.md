@@ -4,6 +4,9 @@
 ### 1. Overview
 CPL-Bench is a CARLA-based synthetic LiDAR benchmark that provides town-scale point clouds acquired from three representative platforms: MLS, ULS, and ALS. It is constructed upon identical virtual environments with shared scene geometry and semantic annotations, enabling direct comparison across different acquisition conditions. The dataset covers eight diverse CARLA towns and provides consistent point-level attributes, including coordinates, colors, semantic labels, and acquisition-related information. By maintaining unified scene semantics while varying platform configurations, CPL-Bench establishes a controlled environment for studying cross-platform generalization and sim-to-real transfer.
 
+<p align="center">
+  <img src="img/cross-platform.png" alt="CPL-Bench Overview" width="600">
+</p>
 
 ### 2. Platform Configurations
 The three platforms are configured with distinct sensor heights, viewing geometries, and trajectory patterns to simulate real-world acquisition conditions:
@@ -53,10 +56,6 @@ To mitigate extreme class sparsity and platform-specific visibility imbalance, t
 *(Note: Original 18-class labels are preserved in the `semantic` attribute for fine-grained research.)*
 
 
-<p align="center">
-  <img src="img/cross-platform.png" alt="CPL-Bench Overview" width="600">
-</p>
-
 ## 📥 Download
 
 The CPL-Bench dataset is available for download. It contains map-level point clouds collected from eight different CARLA towns, organized by platform and town.
@@ -72,8 +71,7 @@ The CPL-Bench dataset is available for download. It contains map-level point clo
   <img src="img/town.png" alt="CARLA Towns" width="800">
 </p>
 
----
-## 📦 Dataset Details
+
 
 
 ## 📝 Citation
