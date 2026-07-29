@@ -12,7 +12,7 @@ The three platforms are configured with distinct sensor heights, viewing geometr
 
 | Platform | Abbrev. | Height | Viewing Geometry | Characteristics |
 | :--- | :---: | :---: | :--- | :--- |
-| **Mobile** | MLS | ~2.0 m | Horizontal (Street-level) | Dense street-level & facade details. |
+| **Mobile** | MLS | ~2.0 m | Lateral view | Dense street-level & facade details. |
 | **UAV** | ULS | ~20 m | Low-altitude Oblique  | Intermediate scale; captures ground & facades. |
 | **Airborne** | ALS | ~200 m | Near-nadir (Top-down)  | Broad coverage; rich roof structures, sparse facades. |
 
