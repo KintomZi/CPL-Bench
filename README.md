@@ -1,36 +1,6 @@
 <h1 align="center">
-  CPL-Bench
+  CPL-Bench: A Unified CARLA-Based Benchmark for Cross-Platform LiDAR Semantic Segmentation
 </h1>
-
-<h4 align="center">
-<a href="xxx" target="_blank">CPL-Bench: A Unified CARLA-Based Benchmark for Cross-Platform LiDAR Semantic Segmentation</a>
-</h4>
-
-<p align="justify">
-LiDAR semantic segmentation has become a fundamental component for 3D scene understanding and autonomous systems. However, the increasing deployment of heterogeneous LiDAR platforms, including Mobile Laser Scanning (MLS), UAV LiDAR (ULS), and Airborne Laser Scanning (ALS), introduces significant distribution shifts caused by variations in viewpoint, occlusion, and sampling density. Existing datasets are predominantly collected from individual platforms, making it difficult to disentangle platform-induced variations from scene content and annotation differences. CPL-Bench addresses this limitation by providing a unified benchmark for controlled cross-platform evaluation and domain generalization in LiDAR semantic segmentation.
-</p>
-
-<p align="center">
-  <img src="img/cross-platform.png" alt="CPL-Bench Overview" width="600">
-</p>
-
-## 📥 Download
-
-The CPL-Bench dataset is available for download. It contains map-level point clouds collected from eight different CARLA towns, organized by platform and town.
-
-**Full Dataset (XYZ, RGB, Labels, and Other Attributes)**
-- 🚧 **Coming soon**
-
-**Lightweight Subset (Only XYZ & Labels)**
-- **Baidu Netdisk**: [Link to be updated] (Extraction code: `xxxx`)
-- **Hugging Face**: [Link to be updated]
-
-<p align="center">
-  <img src="img/town.png" alt="CARLA Towns" width="800">
-</p>
-
----
-## 📦 Dataset Details
 ### 1. Overview
 CPL-Bench is a CARLA-based synthetic LiDAR benchmark that provides town-scale point clouds acquired from three representative platforms: MLS, ULS, and ALS. It is constructed upon identical virtual environments with shared scene geometry and semantic annotations, enabling direct comparison across different acquisition conditions. The dataset covers eight diverse CARLA towns and provides consistent point-level attributes, including coordinates, colors, semantic labels, and acquisition-related information. By maintaining unified scene semantics while varying platform configurations, CPL-Bench establishes a controlled environment for studying cross-platform generalization and sim-to-real transfer.
 
@@ -81,6 +51,29 @@ To mitigate extreme class sparsity and platform-specific visibility imbalance, t
 | **Railtrack(10)** | railtrack(17) |
 
 *(Note: Original 18-class labels are preserved in the `semantic` attribute for fine-grained research.)*
+
+
+<p align="center">
+  <img src="img/cross-platform.png" alt="CPL-Bench Overview" width="600">
+</p>
+
+## 📥 Download
+
+The CPL-Bench dataset is available for download. It contains map-level point clouds collected from eight different CARLA towns, organized by platform and town.
+
+**Full Dataset (XYZ, RGB, Labels, and Other Attributes)**
+- 🚧 **Coming soon**
+
+**Lightweight Subset (Only XYZ & Labels)**
+- **Baidu Netdisk**: [Link to be updated] (Extraction code: `xxxx`)
+- **Hugging Face**: [Link to be updated]
+
+<p align="center">
+  <img src="img/town.png" alt="CARLA Towns" width="800">
+</p>
+
+---
+## 📦 Dataset Details
 
 
 ## 📝 Citation
