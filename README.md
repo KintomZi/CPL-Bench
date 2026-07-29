@@ -83,5 +83,5 @@ The CPL-Bench dataset is available for download. It contains map-level point clo
 
 - [CARLA Simulator](https://github.com/carla-simulator/carla)
 - [Paris-CARLA-3D: A Real and Synthetic Outdoor Point Cloud  Dataset for Challenging Tasks in 3D Mapping](https://github.com/jedeschaud/paris_carla_simulator)
-- [WHU-Synthetic: A Synthetic Perception Dataset for 3-D Multitask Model Research](https://github.com/WHU-USI3DV/WHU-Synthetic/)
-- [Cross-view Domain Generalization via Geometric  Consistency for LiDAR Semantic Segmentation](https://github.com/KintomZi/CVGC-DG)
+- [Point Transformer V3: Simpler, Faster, Stronger](https://github.com/pointcept/pointtransformerv3)
+- [4D Spatio-Temporal ConvNets: Minkowski Convolutional Neural Networks](https://github.com/NVIDIA/MinkowskiEngine)
