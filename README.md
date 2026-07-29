@@ -39,7 +39,7 @@ CPL-Bench is a CARLA-based synthetic LiDAR benchmark that provides town-scale po
 The three platforms are configured with distinct sensor heights, viewing geometries, and trajectory patterns to simulate real-world acquisition conditions:
 
 | Platform | Abbrev. | Height | Viewing Geometry | Characteristics |
-| :--- | :---: | :---: | :--- | :--- | :--- |
+| :--- | :---: | :---: | :--- | :--- |
 | **Mobile** | MLS | ~2.0 m | Horizontal (Street-level) | Dense street-level & facade details. |
 | **UAV** | ULS | ~20 m | Low-altitude Oblique  | Intermediate scale; captures ground & facades. |
 | **Airborne** | ALS | ~200 m | Near-nadir (Top-down)  | Broad coverage; rich roof structures, sparse facades. |
