@@ -5,7 +5,9 @@
 </h4>
 
 <p align="justify">
-LiDAR point cloud semantic segmentation is a fundamental task for 3D scene understanding. As LiDAR data are increasingly acquired from diverse platforms, robust cross-platform semantic understanding becomes increasingly important. However, existing LiDAR datasets are mostly built for a single platform, making it difficult to systematically study cross-platform generalization and semantic consistency under varying viewpoints, heights, densities, and occlusion patterns. To address this gap, we introduce CPL-Bench, a Cross-Platform LiDAR Benchmark for cross-platform LiDAR semantic segmentation. Built upon CARLA, CPL-Bench covers three representative acquisition platforms, including MLS, UAV, and ALS, under unified urban scenes, category taxonomy, and annotation protocol. This controllable design decouples platform-induced variations from scene and annotation differences, enabling fair evaluation of models under cross-platform settings.
+LiDAR point cloud semantic segmentation is fundamental for 3D scene understanding. With the shift towards multi-platform collaborative sensing (Mobile, UAV, and Airborne), obtaining consistent semantic interpretations across heterogeneous platforms has become crucial. However, existing datasets are mostly platform-specific, entangling platform differences with scene and annotation variations. 
+
+**CPL-Bench** addresses this gap by providing map-level point clouds from three representative platforms under **shared scene semantics, a unified 10-class taxonomy, and consistent annotations** built upon the CARLA simulator. It effectively decouples platform-induced variations from scene content, serving as a controlled testbed for cross-platform domain generalization and sim-to-real transfer.
 </p>
 
 <p align="center">
