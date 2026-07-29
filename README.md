@@ -5,7 +5,9 @@
 </h4>
 
 <p align="justify">
-LiDAR point cloud semantic segmentation is fundamental for 3D scene understanding. With the shift towards multi-platform collaborative sensing (Mobile, UAV, and Airborne), obtaining consistent semantic interpretations across heterogeneous platforms has become crucial. However, existing datasets are mostly platform-specific, entangling platform differences with scene and annotation variations. CPL-Bench addresses this gap by providing map-level point clouds from three representative platforms under shared scene semantics, a unified 10-class taxonomy, and consistent annotations built upon the CARLA simulator. It effectively decouples platform-induced variations from scene content, serving as a controlled testbed for cross-platform domain generalization and sim-to-real transfer.
+LiDAR point cloud semantic segmentation is fundamental for 3D scene understanding. With the shift towards multi-platform collaborative sensing (Mobile, UAV, and Airborne), obtaining consistent semantic interpretations across heterogeneous platforms has become crucial. However, existing datasets are mostly platform-specific, entangling platform differences with scene and annotation variations. 
+<br><br>
+<strong>CPL-Bench</strong> addresses this gap by providing map-level point clouds from three representative platforms under shared scene semantics, a unified 10-class taxonomy, and consistent annotations built upon the CARLA simulator. It effectively decouples platform-induced variations from scene content, serving as a controlled testbed for cross-platform domain generalization and sim-to-real transfer.
 </p>
 
 <p align="center">
@@ -32,7 +34,11 @@ The CPL-Bench dataset is available for download. It contains map-level point clo
 ---
 ## 📦 Dataset Details
 ### 1. Overview
-CPL-Bench is built upon the CARLA v0.9.16 simulation engine to provide a controllable data foundation for studying platform-induced variations in LiDAR semantic segmentation. Eight built-in CARLA towns, i.e., `Town01`--`Town07` and `Town10`, are selected to cover diverse urban forms and terrain conditions, including suburban residential areas, downtown business districts, mountainous towns, rural regions, and waterfront urban scenes. These towns exhibit substantial differences in building density, vegetation coverage, road topology, and terrain relief, enabling controlled cross-platform LiDAR data generation under varied geographic conditions. For each town, LiDAR data are collected from three representative platforms, namely vehicle-mounted, UAV-borne, and airborne platforms, under a unified category taxonomy and annotation protocol, so that platform-induced variations can be analyzed while keeping scene semantics consistent.
+CPL-Bench comprises map-level point clouds from eight diverse CARLA environments (`Town01`–`Town07` and `Town10`), covering suburban, downtown, mountainous, rural, and waterfront landscapes. Using the CARLA v0.9.16 engine, we systematically simulate data acquisition from three distinct platforms—Mobile (MLS), UAV-borne (ULS), and Airborne (ALS)—within each identical scene. 
+
+By sharing the exact same underlying geometry and unified semantic taxonomy, this controlled design strictly decouples platform-induced variations (e.g., viewpoint, occlusion, and point density) from scene content and annotation differences. This makes CPL-Bench an ideal testbed for isolating distribution shifts and evaluating cross-platform domain generalization.
+
+
 
 ### 2. Platform Configurations
 The three platforms are configured with distinct sensor heights, viewing geometries, and trajectory patterns to simulate real-world acquisition conditions:
