@@ -18,7 +18,7 @@ LiDAR semantic segmentation has become a fundamental component for 3D scene unde
 
 The CPL-Bench dataset is available for download. It contains map-level point clouds collected from eight different CARLA towns, organized by platform and town.
 
-**Full Dataset (XYZ, RGB, Labels, and Auxiliary Attributes)**
+**Full Dataset (XYZ, RGB, Labels, and Other Attributes)**
 - 🚧 **Coming soon** (不久后更新)
 
 **Lightweight Subset (Only XYZ & Labels)**
