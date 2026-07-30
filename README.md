@@ -65,7 +65,7 @@ The CPL-Bench dataset is available for download. It contains map-level point clo
 - 🚧 **Coming soon**
 
 **Lightweight Subset (Only XYZ & Labels)**
-- **Baidu Netdisk**: [https://pan.baidu.com/s/1teYcPdIPL50tjxr-AylNUA] (Extraction code: `eger`)
+- [**Baidu Netdisk**](https://pan.baidu.com/s/1DatGR71DeUtTvV9-75CHvA) (Extraction code: `342w`)
 - **Hugging Face**: [Link to be updated]
 
 <p align="center">
