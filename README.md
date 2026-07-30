@@ -66,7 +66,7 @@ The CPL-Bench dataset is available for download. It contains map-level point clo
 
 **Lightweight Subset (Only XYZ & Labels)**
 - [**Baidu Netdisk**](https://pan.baidu.com/s/1DatGR71DeUtTvV9-75CHvA) (Extraction code: `342w`)
-- [**Hugging Face**](https://huggingface.co/datasets/Kintom/CPL-Bench/lightweight)
+- [**Hugging Face**](https://huggingface.co/datasets/Kintom/CPL-Bench/tree/main/lightweight)
 
 <p align="center">
   <img src="img/town.png" alt="CARLA Towns" width="800">
