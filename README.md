@@ -16,10 +16,11 @@ Comparison with real and synthetic LiDAR point cloud datasets. A, U, and M denot
 <table>
 <thead><tr><th>Origin</th><th>Dataset</th><th>Platform</th><th>Height</th><th>#Class</th><th>#Points</th><th>RGB</th><th>Density (pts/m²)</th><th>Area (km²)</th><th>Cities/Scenes</th></tr></thead>
 <tbody>
-<tr><td rowspan="8">Real</td><td><a href="https://www.isprs.org/resources/datasets/benchmarks/UrbanSemLab/default.aspx">ISPRS</a></td><td>A</td><td>800</td><td>9</td><td>1.2M</td><td>✗</td><td>4–7</td><td>0.1</td><td>1</td></tr>
+<tr><td rowspan="9">Real</td><td><a href="https://www.isprs.org/resources/datasets/benchmarks/UrbanSemLab/default.aspx">ISPRS</a></td><td>A</td><td>800</td><td>9</td><td>1.2M</td><td>✗</td><td>4–7</td><td>0.1</td><td>1</td></tr>
 <tr><td><a href="https://github.com/Yusheng-Xu/LASDU-Semantic-Labeling-Benchmark">LASDU</a></td><td>A</td><td>1200</td><td>5</td><td>3.12M</td><td>✗</td><td>3–4</td><td>1.02</td><td>1</td></tr>
 <tr><td><a href="https://go.udayton.edu/dales3d">DALES</a></td><td>A</td><td>1300</td><td>8</td><td>505M</td><td>✗</td><td>50</td><td>10</td><td>1</td></tr>
 <tr><td><a href="https://huggingface.co/datasets/links-ads/Turin3D">Turin3D</a></td><td>A</td><td>1000</td><td>6</td><td>69M</td><td>✓</td><td>30–40</td><td>1.43</td><td>1</td></tr>
+<tr><td><a href="https://v-sense.scss.tcd.ie/DublinCity/">DublinCity</a></td><td>A</td><td>300</td><td>13</td><td>260M</td><td>✗</td><td>348</td><td>2.0</td><td>1</td></tr>
 <tr><td><a href="https://ifpwww.ifp.uni-stuttgart.de/benchmark/hessigheim/default.aspx">Hessigheim 3D</a></td><td>U</td><td>50</td><td>11</td><td>74M</td><td>✓</td><td>800</td><td>0.19</td><td>1</td></tr>
 <tr><td><a href="https://github.com/WeikaiTan/Toronto-3D">Toronto-3D</a></td><td>M</td><td>--</td><td>8</td><td>78.3M</td><td>✓</td><td>1000</td><td>≈0.08</td><td>1</td></tr>
 <tr><td><a href="https://npm3d.fr/paris-lille-3d">Paris-Lille-3D</a></td><td>M</td><td>--</td><td>9 (50)</td><td>143.1M</td><td>✗</td><td>≈2000</td><td>≈0.7</td><td>2</td></tr>
