@@ -26,11 +26,11 @@ Comparison with real and synthetic LiDAR point cloud datasets. A, U, and M denot
 <tr><td><a href="https://npm3d.fr/paris-lille-3d">Paris-Lille-3D</a></td><td>M</td><td>--</td><td>9 (50)</td><td>143.1M</td><td>✗</td><td>≈2000</td><td>≈0.7</td><td>2</td></tr>
 <tr><td><a href="https://whu3d.com/">WHU-Urban3D</a></td><td>A–M</td><td>--</td><td>18 (35)</td><td>213M/393M</td><td>✗</td><td>--</td><td>3.2</td><td>2</td></tr>
 <tr><td rowspan="6">Synthetic</td><td><a href="http://www.synthcity.xyz/">SynthCity</a></td><td>M</td><td>--</td><td>9</td><td>368M</td><td>✓</td><td>≈1500</td><td>≈0.25</td><td>1</td></tr>
-<tr><td><a href="https://npm3d.fr/paris-carla-3d">Paris-CARLA-3D</a></td><td>M</td><td>≈12</td><td>23</td><td>760M</td><td>✓</td><td>≈1200</td><td>≈0.6</td><td>8</td></tr>
+<tr><td><a href="https://npm3d.fr/paris-carla-3d">Paris-CARLA-3D</a></td><td>M</td><td>≈2</td><td>23</td><td>760M</td><td>✓</td><td>≈1200</td><td>≈0.6</td><td>8</td></tr>
 <tr><td><a href="https://github.com/xiaoaoran/SynLiDAR">SynLiDAR</a></td><td>M</td><td>--</td><td>32</td><td>19482M</td><td>✗</td><td>--</td><td>--</td><td>13</td></tr>
-<tr><td><a href="https://github.com/meidachen/STPLS3D">STPLS3D</a></td><td>U</td><td>--</td><td>18</td><td>150M</td><td>✓</td><td>≈120</td><td>16</td><td>67</td></tr>
+<tr><td><a href="https://github.com/meidachen/STPLS3D">STPLS3D</a></td><td>U</td><td>--</td><td>18</td><td>2198M</td><td>✓</td><td>≈120</td><td>16</td><td>67</td></tr>
 <tr><td><a href="https://github.com/WHU-USI3DV/WHU-Synthetic">WHU-Synthetic</a></td><td>M</td><td>--</td><td>26</td><td>--</td><td>✗</td><td>--</td><td>--</td><td>11</td></tr>
-<tr><td><strong><a href="https://github.com/KintomZi/CPL-Bench">CPL-Bench (Ours)</a></strong></td><td>A–U–M</td><td>2–200</td><td>10 (17)</td><td>222M/1040M/1532M</td><td>✓</td><td>10–1800</td><td>7</td><td>8</td></tr>
+<tr><td><strong><a href="https://github.com/KintomZi/CPL-Bench">CPL-Bench (Ours)</a></strong></td><td>A–U–M</td><td>2–200</td><td>10 (17)</td><td>222M/1039M/1532M</td><td>✓</td><td>10–1800</td><td>7</td><td>8</td></tr>
 </tbody>
 </table>
 
