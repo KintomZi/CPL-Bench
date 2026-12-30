@@ -11,7 +11,7 @@ CPL-Bench introduces a new unified benchmark for cross-platform LiDAR semantic s
 
 ### Dataset Comparison
 
-Comparison with real and synthetic LiDAR point cloud datasets. A, U, and M denote airborne, UAV-borne, and mobile platforms, respectively. CPL-Bench covers all three platforms under a unified semantic segmentation setting.
+Comparison with real and synthetic geospatial 3D point cloud datasets. A, U, and M denote airborne, UAV-borne, and mobile platforms, respectively. CPL-Bench covers all three platforms under a unified semantic segmentation setting.
 
 <table>
 <thead><tr><th>Origin</th><th>Dataset</th><th>Platform</th><th>#Class</th><th>#Points<br>(M)</th><th>RGB</th><th>Density<br>(pts/m²)</th><th>Area<br>(km²)</th></tr></thead>
